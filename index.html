@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorFlyStudio</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+
+<body>
+    <header class="site-header"> 
+        <h1 class="site-title">ColorFly Studio</h1> 
+        <p class="site-subtitle"> Tu estudio de diseño gráfico y desarrollo web</p> 
+    </header>
+
+    <main class="main-content"> 
+        <section class="controls"> 
+
+            <div class="control-group"> 
+            <h2 class="site-title">Tamaño</h2>
+            <div class="button-group">
+                <button type="button" class="btn-size active" value="6">6</button>
+                <button type="button" class="btn-size" value="8">8</button>
+                <button type="button" class="btn-size" value="9">9</button>
+            </div>
+            </div>
+
+            <div class="control-group">
+             <h2 class="site-title">formato</h2>
+             <div class="radio-group">
+                <label>
+                    <input type="radio" name="format" value="hex" checked> HEX
+                </label>
+                <label>
+                    <input type="radio" name="format" value="hsl"> HSL
+                </label>
+            </div>
+            </div>
+             <button type="button" class="btn-generate" id="generate-btn">Generar Paleta</button>  
+        </section>
+            <section class="palette-container" id="palette-container">
+                <!-- Aquí se mostrarán las paletas generadas -->
+            </section>
+        </main>
+        
+        
+        <footer class="site-footer">
+            <p>&copy; 2024 ColorFly Studio. Todos los derechos reservados.</p>
+        </footer>
+        <script src="./JS/index.js"></script>
+    </body>
+</html>
